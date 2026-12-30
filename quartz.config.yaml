@@ -1,0 +1,80 @@
+# yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+extends: default
+
+configuration:
+  pageTitle: "Stevy's Digital Garden"
+  pageTitleSuffix: " — Stevy's Digital Garden"
+  enableSPA: true
+  enablePopovers: true
+  prefetch: viewport
+  analytics: null
+  locale: en-US
+  baseUrl: stevyop.github.io
+  ignorePatterns:
+    - Private
+    - private
+    - "**/Private/**"
+    - "**/private/**"
+    - templates
+    - .obsidian
+  theme:
+    fontOrigin: googleFonts
+    cdnCaching: true
+    typography:
+      title: Newsreader
+      header: Newsreader
+      body: Inter
+      code: JetBrains Mono
+    colors:
+      lightMode:
+        light: "#fcfcfb"
+        lightgray: "#e6e5e0"
+        gray: "#8c8b85"
+        darkgray: "#333330"
+        dark: "#161614"
+        secondary: "#2c4a5e"
+        tertiary: "#4f6d7a"
+        highlight: rgba(44, 74, 94, 0.08)
+        textHighlight: "#f5e6a388"
+      darkMode:
+        light: "#161618"
+        lightgray: "#393639"
+        gray: "#7f7f7f"
+        darkgray: "#d4d4d4"
+        dark: "#ebebec"
+        secondary: "#7b97aa"
+        tertiary: "#84a59d"
+        highlight: rgba(143, 159, 169, 0.15)
+        textHighlight: "#b3aa0288"
+  links:
+    markdownLinkResolution: shortest
+  contentIndex:
+    enableSiteMap: true
+    enableRSS: true
+
+plugins:
+  - source: "@quartz-community/darkmode"
+    enabled: false
+  - source: "@quartz-community/tag-list"
+    enabled: true
+    layout:
+      position: beforeBody
+      priority: 30
+  - source: "@quartz-community/explorer"
+    enabled: true
+    options:
+      title: Garden
+      folderClickBehavior: link
+      folderDefaultState: collapsed
+      useSavedState: true
+    layout:
+      position: left
+      priority: 50
+  - source: "@quartz-community/footer"
+    enabled: true
+    options:
+      links:
+        GitHub: https://github.com/stevyOP/stevyop.github.io
+    layout:
+      position: footer
+      priority: 50

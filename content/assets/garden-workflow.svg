@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 150" role="img" aria-label="Publishing workflow from Obsidian Public folder to Quartz 5 and GitHub Pages">
+  <rect width="760" height="150" fill="#faf9f6" rx="8"/>
+  <rect x="24" y="34" width="180" height="82" rx="6" fill="#ffffff" stroke="#d4d4d0" stroke-width="1.5"/>
+  <text x="114" y="68" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1f2328">Obsidian Vault</text>
+  <text x="114" y="92" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57606a">Public/ notes only</text>
+
+  <line x1="204" y1="75" x2="278" y2="75" stroke="#8c959f" stroke-width="1.5"/>
+  <polygon points="278,70 288,75 278,80" fill="#8c959f"/>
+  <text x="246" y="63" text-anchor="middle" font-family="monospace" font-size="11" fill="#57606a">publish.ps1</text>
+
+  <rect x="290" y="34" width="180" height="82" rx="6" fill="#ffffff" stroke="#d4d4d0" stroke-width="1.5"/>
+  <text x="380" y="68" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1f2328">Quartz 5</text>
+  <text x="380" y="92" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57606a">Build &amp; validate locally</text>
+
+  <line x1="470" y1="75" x2="544" y2="75" stroke="#8c959f" stroke-width="1.5"/>
+  <polygon points="544,70 554,75 544,80" fill="#8c959f"/>
+  <text x="512" y="63" text-anchor="middle" font-family="monospace" font-size="11" fill="#57606a">git push</text>
+
+  <rect x="556" y="34" width="180" height="82" rx="6" fill="#ffffff" stroke="#d4d4d0" stroke-width="1.5"/>
+  <text x="646" y="68" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1f2328">GitHub Pages</text>
+  <text x="646" y="92" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57606a">stevyop.github.io</text>
+</svg>
